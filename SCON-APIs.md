@@ -1,0 +1,11 @@
+The SCON library provides a set of flexible and extensible APIs for SCON operations.
+* [init](scon_init)
+* [create](scon_create)
+* [send](scon_send)
+* [recv](scon_recv)
+* [recv cancel](scon_recv_cancel)
+* [xcast](scon_xcast)
+* [barrier](scon_barrier)
+* [getinfo](scon_getinfo)
+* [delete](scon_delete)
+* [finalize](scon_finalize)

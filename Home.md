@@ -1,5 +1,3 @@
-Welcome to the SCON wiki!
-
 # Overview
 The SCalable Overlay Network (SCON) provides high speed, reliable, resilient communication services at scale for management and monitoring tools and utilities operating at the system and job level. The SCON primarily provides scalable command dissemination, inflight data reduction and reliable event notification capabilities. Today, most system and job management systems have their own integrated overlay network or leverage off the shelf TBONs (Tree Based Overlay Network) like MRNET or leverage MPI libraries for communications at scale. The existing off the shelf TBONs do not address the scalability, reliability and resilience requirements of exascale systems.  The goal of this project is to provide a common, reliable, resilient and highly scalable (exascale) overlay network service that can be used by any cluster management/control system or applications.  
 The SCON provides point to point and collective communications. The SCON collective operations are limited to broadcast (or xcast) and barrier (or all-gather), which are the most common operations in management and tool programs. The SCON consciously does not mimic the rich set of collective operations provided by the MPI and other parallel programming libraries in order to keep it simple.  
@@ -29,4 +27,3 @@ Other
 1. Parallel I/O services.  
 2. MPI Standard in/out/err forwarding  
 3. Scalable Identity services  
-
